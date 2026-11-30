@@ -1,7 +1,7 @@
 {
     "_copyright": "© 2026 James Edward Honiball. All Rights Reserved. Tomo™ (友)",
-    "version": "2.8.0",
-    "url": "https://raw.githubusercontent.com/Tokeloshe/tomo/main/tomo.koplugin-v2.8.0.zip",
-    "notes": "One quiet addition: Settings now has Link a phone, ready for the Tomo app for iPhone that is on its way. Sign-in is safer underneath. Nothing else changes.",
+    "version": "2.8.1",
+    "url": "https://raw.githubusercontent.com/Tokeloshe/tomo/main/tomo.koplugin-v2.8.1.zip",
+    "notes": "Leave Tomo now truly removes you from the server. Settings also has Link a phone, ready for the Tomo app for iPhone that is on its way.",
     "min_koreader": "2024.07"
 }
