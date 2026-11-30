@@ -176,7 +176,7 @@ Export my data
 Leave Tomo
 
 ABOUT
-Tomo v2.7.4
+Tomo v2.8.0
 友 (tomo) means "friend" in Japanese.
 (c) 2026 James Edward Honiball
 ```
@@ -240,7 +240,7 @@ When it finishes, safely eject the drive and restart KOReader. The same command 
 - **Check the second page of the Tools menu.** KOReader paginates its menus, and Tomo may be on page two.
 - **Check Plugin management.** On KOReader 2026.07 and later, open Tools → More tools → Plugin management → User plugins and make sure Tomo is enabled. A plugin switched off there is hidden from the Tools menu.
 - **Check the folder nesting.** The file `main.lua` must be at `plugins/tomo.koplugin/main.lua`. If it ended up at `plugins/tomo.koplugin/tomo.koplugin/main.lua`, move the inner folder up one level.
-- **Check the folder name.** It must be exactly `tomo.koplugin`, not `tomo.koplugin-v2.7.4` or `tomo`.
+- **Check the folder name.** It must be exactly `tomo.koplugin`, not `tomo.koplugin-v2.8.0` or `tomo`.
 - **Restart properly.** Exit KOReader fully and reopen it.
 
 ## Supported devices
