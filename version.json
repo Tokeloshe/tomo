@@ -1,7 +1,7 @@
 {
     "_copyright": "© 2026 James Edward Honiball. All Rights Reserved. Tomo™ (友)",
-    "version": "2.9.0",
-    "url": "https://raw.githubusercontent.com/Tokeloshe/tomo/main/tomo.koplugin-v2.9.0.zip",
-    "notes": "The Conservatory has seeds. Leave a thought in the book you are reading, or a line you loved, and it waits there for whoever reads that book next.",
+    "version": "2.9.1",
+    "url": "https://raw.githubusercontent.com/Tokeloshe/tomo/main/tomo.koplugin-v2.9.1.zip",
+    "notes": "The Conservatory has seeds: leave a thought in the book you are reading for whoever reads it next. This update also keeps your e-reader and the Tomo app agreed on which book you are in.",
     "min_koreader": "2024.07"
 }
