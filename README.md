@@ -1,137 +1,149 @@
 <!-- © 2026 James Edward Honiball. All Rights Reserved. -->
 <!-- Tomo™ (友) — Social Reading Companion for Kobo -->
 
-# Tomo
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
+    <img src="assets/hero-light.png" width="660" alt="Tomo (友). A quiet place to talk about what you are reading.">
+  </picture>
+</p>
 
-[![Latest release](https://img.shields.io/github/v/release/Tokeloshe/tomo?sort=semver&label=release&color=blue)](https://github.com/Tokeloshe/tomo/releases/latest)
-[![Downloads of the latest release](https://img.shields.io/github/downloads/Tokeloshe/tomo/latest/total?label=downloads%20(latest)&color=success)](https://github.com/Tokeloshe/tomo/releases/latest)
-[![Sponsor](https://img.shields.io/badge/sponsor-GitHub-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Tokeloshe)
-[![Buy me a coffee](https://img.shields.io/badge/buy%20me%20a%20coffee-%245-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/Tokeloshe)
+<p align="center">
+  Tomo (友, friend) is a quiet reading companion.<br>
+  It lives on Kobo and Kindle e-readers, and on iPhone, iPad and Mac, with the same rooms and the same readers everywhere.
+</p>
 
-A social reading companion for Kobo and Kindle e-readers, now also on iPhone and iPad, with the Mac app on the way.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/family-ereader-dark.png">
+    <img src="assets/family-ereader-light.png" width="340" alt="On your e-reader">
+  </picture>
+</p>
 
-Tomo (友, friend) is a plugin for KOReader that adds quiet social presence to your reading life. It is not a social network. It has no feed, no algorithm, no engagement metrics. It is simply a place where readers can be together.
+<p align="center">
+  <a href="https://github.com/Tokeloshe/tomo/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-kobo-dark.png"><img src="assets/btn-kobo-light.png" width="244" alt="Tomo for Kobo: free plugin for KOReader, download the latest release"></picture></a>
+  <a href="https://github.com/Tokeloshe/tomo/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-kindle-dark.png"><img src="assets/btn-kindle-light.png" width="244" alt="Tomo for Kindle: free plugin for KOReader, download the latest release"></picture></a>
+</p>
 
-## Tomo for iPhone, iPad and Mac
+<p align="center"><sub>Free. Tomo runs inside <a href="https://koreader.rocks/">KOReader</a> on your e-reader. See <a href="#installation">Installation</a> below.</sub></p>
 
-[![Tomo for iPhone on the App Store](https://img.shields.io/badge/iPhone-App%20Store-1a1a18?style=for-the-badge)](https://apps.apple.com/app/tomo-reading-companion/id6841104433)
-[![Tomo for iPad on the App Store](https://img.shields.io/badge/iPad-App%20Store-1a1a18?style=for-the-badge)](https://apps.apple.com/app/tomo-reading-companion/id6841104433)
-[![Tomo for Mac: coming soon](https://img.shields.io/badge/Mac-Coming%20Soon-8a8a8a?style=for-the-badge)](https://tomo.lightwards.com)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/family-apple-dark.png">
+    <img src="assets/family-apple-light.png" width="340" alt="On iPhone, iPad and Mac">
+  </picture>
+</p>
 
-Tomo is on the App Store for iPhone and iPad, and the Mac app is coming. The same rooms, the same seeds in the Conservatory, the same readers. Letters are written by hand there too, with a finger or an Apple Pencil, and a paper book can join in: point the camera at its barcode and Tomo knows what you are reading.
+<!--
+  WHEN THE MAC APP IS RELEASED, make these four edits. Nothing else on the page mentions
+  that the Mac app is waiting.
+  1. The Mac button, the third link just below. Replace the whole line with:
+     <a href="https://apps.apple.com/app/tomo-reading-companion/id6841104433"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-mac-dark.png"><img src="assets/btn-mac-light.png" width="244" alt="Tomo for Mac on the App Store"></picture></a>
+  2. The caption under the buttons: delete the line "The Mac app is with Apple for review."
+  3. Under "One reader, every device": delete the paragraph that begins
+     "The Mac app is with Apple for review;".
+  4. Same section, first paragraph: change "for iPhone and iPad." to
+     "for iPhone, iPad and Mac."
+  Then delete this comment. assets/btn-mac-soon-light.png and -dark.png can go too.
+-->
+<p align="center">
+  <a href="https://apps.apple.com/app/tomo-reading-companion/id6841104433"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-iphone-dark.png"><img src="assets/btn-iphone-light.png" width="244" alt="Tomo for iPhone on the App Store"></picture></a>
+  <a href="https://apps.apple.com/app/tomo-reading-companion/id6841104433"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-ipad-dark.png"><img src="assets/btn-ipad-light.png" width="244" alt="Tomo for iPad on the App Store"></picture></a>
+  <a href="https://tomo.lightwards.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-mac-soon-dark.png"><img src="assets/btn-mac-soon-light.png" width="244" alt="Tomo for Mac: coming soon"></picture></a>
+</p>
 
-If you already use Tomo on your e-reader, a short code from *Settings → Link a phone* makes you the same reader on every device. You do not need an e-reader to use the apps.
+<p align="center"><sub>
+A subscription with a free trial.
+The Mac app is with Apple for review.
+</sub></p>
 
-The Mac app is with Apple for review; its button will lead to the App Store when it is released. The apps are a subscription with a free trial. The plugin for e-readers stays free.
+<p align="center">
+  <a href="https://github.com/Tokeloshe/tomo/releases/latest"><img src="https://img.shields.io/github/v/release/Tokeloshe/tomo?sort=semver&label=release&style=flat-square&labelColor=6b6560&color=1a1a18" alt="Latest release"></a>
+  <a href="https://github.com/Tokeloshe/tomo/releases/latest"><img src="https://img.shields.io/github/downloads/Tokeloshe/tomo/latest/total?label=downloads%20(latest)&style=flat-square&labelColor=6b6560&color=5b7a5b" alt="Downloads of the latest release"></a>
+  <a href="https://github.com/sponsors/Tokeloshe"><img src="https://img.shields.io/badge/sponsor-GitHub-b5747a?style=flat-square&labelColor=6b6560" alt="Sponsor on GitHub"></a>
+  <a href="https://buymeacoffee.com/Tokeloshe"><img src="https://img.shields.io/badge/buy%20me%20a%20coffee-%245-a08050?style=flat-square&labelColor=6b6560" alt="Buy me a coffee, $5"></a>
+</p>
 
-## A place for readers
+<br>
+
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/plate-place-dark.png">
+    <img src="assets/plate-place-light.png" width="340" alt="A place for readers (本屋, hon'ya, bookshop)">
+  </picture>
+</h2>
 
 Imagine a small bookshop at the edge of your neighbourhood. You visit when you want to. It is always there. It never calls to you. Inside, eight rooms (one for fantasy, one for romance, one for literary fiction, and five more) where readers leave notes for each other between the shelves.
 
-Tomo is that bookshop, living inside your e-reader.
+Tomo is that bookshop, living inside your e-reader and, now, on your iPhone, iPad and Mac.
 
-**Genre rooms.** Eight permanent rooms where readers gather around what they love: Fantasy and Sci-Fi, Romance, Literary Fiction, Thriller and Mystery, Non-Fiction, Horror, Historical Fiction, and Young Adult. Messages are paginated like book pages. Tap to turn.
+It adds quiet social presence to your reading life. It is not a social network. It has no feed, no algorithm, no engagement metrics. It is simply a place where readers can be together.
 
-**The Conservatory.** Leave a seed in the book you are reading: a line you loved, or a thought of your own. It waits there for whoever reads that book next, and their seeds wait for you. A seed is shown only once you have read as far as the reader who planted it, so nothing is given away. Answer a seed and that book's room blooms. A room also blooms by itself when two readers are in the same book at the same time. No one creates it. It simply appears, like wildflowers. A seed fades after a year, a room after a month of quiet.
+<p align="center">
+  <img src="assets/eink-home.png" width="416" alt="Illustration of the Tomo home screen on an e-reader: the season in the header, the book being read, the eight rooms, the Conservatory and pen pal letters.">
+  <img src="assets/shot-iphone-home.png" width="278" alt="Screenshot of the Tomo home screen on iPhone.">
+</p>
 
-**Pen pal letters.** On devices that support drawing, you can be matched with another reader who shares your taste. Exchange handwritten ink letters drawn on your screen. Letters take hours to arrive, not because the network is slow, but because that is how letters work.
+<p align="center"><sub>The e-reader panels on this page are illustrations, drawn for this page. The iPhone, iPad and Mac images are real screenshots.</sub></p>
 
-**Postcrossing.** Draw a letter and send it into the world. After you send one, you receive one from a different reader somewhere. Like postcrossing, but for people who read.
+The home screen shows everything at a glance. The current sekki season sits in the header. Tap it for details. Tap any room name to enter it. On the e-reader, tap [shelf] to see your profile.
 
-**The 24 Sekki.** Tomo follows the ancient Japanese calendar of 24 micro-seasons. The current season appears quietly on the home screen. On colour devices, the background shifts subtly through the year. You may never notice. That is the point.
+### One reader, every device
 
-## What it looks like
+Tomo began as a plugin for KOReader on Kobo and Kindle. It is now also on the App Store for iPhone and iPad. The same rooms, the same seeds in the Conservatory, the same readers. Letters are written by hand there too, with a finger or an Apple Pencil, and a paper book can join in: point the camera at its barcode and Tomo knows what you are reading.
 
-### Home screen
+If you already use Tomo on your e-reader, a short code from *Settings → Link a phone* makes you the same reader on every device. You do not need an e-reader to use the apps.
 
-```
-友 tomo                    春分 · Vernal equinox     [shelf]
+The apps are a subscription with a free trial. The plugin for e-readers stays free.
 
-READING NOW
-Gods, Wasps and Stranglers
-Mike Shanahan
-─────────────────────────────────────────────
-ROOMS
-Fantasy & Sci-Fi
-Romance
-Literary Fiction
-Thriller & Mystery
-Non-Fiction
-Horror
-Historical Fiction
-Young Adult
-─────────────────────────────────────────────
-Conservatory
-─────────────────────────────────────────────
-PEN PAL
-Find a reader to write to
-Send a letter to a stranger
-Letters sent: 4 · Letters received: 0
-Letters received
-```
+The Mac app is with Apple for review; its button will lead to the App Store when it is released.
 
-The home screen shows everything at a glance. The current sekki season sits in the header. Tap it for details. Tap any room name to enter it. Tap [shelf] to see your profile.
+<p align="center">
+  <img src="assets/shot-devices.png" width="760" alt="Screenshots of Tomo on three devices, shown inside plain drawn outlines: the home screen on Mac, the Conservatory on iPad and a genre room on iPhone.">
+</p>
 
-### Inside a genre room
+<br>
 
-```
-← Fantasy & Sci-Fi                      Page 1 of 1
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/plate-rooms-dark.png">
+    <img src="assets/plate-rooms-light.png" width="340" alt="The eight rooms (部屋, heya, rooms)">
+  </picture>
+</h2>
 
-  driftwood42                           2 hours ago
-  Started reading!
+Eight permanent rooms where readers gather around what they love. Each has its own quiet colour.
 
-  quietshore                           yesterday
-  The magic system in this one is so
-  well thought out
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/rooms-dark.png">
+    <img src="assets/rooms-light.png" width="600" alt="The eight rooms: Fantasy and Sci-Fi, Romance, Literary Fiction, Thriller and Mystery, Non-Fiction, Horror, Historical Fiction, and Young Adult.">
+  </picture>
+</p>
 
-  ─────────────────────────────────────
-  Started reading! | Great point | Tell me more
+Messages are paginated like book pages. Tap to turn. On the e-reader, quick reply buttons sit below the messages for fast responses. Tap the text field to type your own message. Tap the back arrow to return home.
 
-  Write something...
-```
+<p align="center">
+  <img src="assets/eink-room.png" width="416" alt="Illustration of a genre room on an e-reader: two short messages, three quick replies and a field to write in.">
+  <img src="assets/shot-iphone-room.png" width="278" alt="Screenshot of the Fantasy and Sci-Fi room on iPhone.">
+</p>
 
-Messages are paginated like book pages. Quick reply buttons sit below the messages for fast responses. Tap the text field to type your own message. Tap the back arrow to return home.
+<br>
 
-### Drawing a letter
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/plate-conservatory-dark.png">
+    <img src="assets/plate-conservatory-light.png" width="340" alt="The Conservatory (温室, onshitsu, conservatory)">
+  </picture>
+</h2>
 
-```
-← Letter to driftwood42
+Leave a seed in the book you are reading: a line you loved, or a thought of your own. It waits there for whoever reads that book next, and their seeds wait for you. A seed is shown only once you have read as far as the reader who planted it, so nothing is given away.
 
-  ┌─────────────────────────────────┐
-  │                                 │
-  │     (your handwritten ink       │
-  │      drawing appears here)      │
-  │                                 │
-  │                                 │
-  └─────────────────────────────────┘
+Answer a seed and that book's room blooms. A room also blooms by itself when two readers are in the same book at the same time. No one creates it. It simply appears, like wildflowers. A seed fades after a year, a room after a month of quiet.
 
-  ink · sepia · blue · rose · brown · green · plum · amber
-
-                [Clear]    [Send]
-```
-
-On devices with a stylus, draw with the pen at 4px width. On touchscreen devices, draw with your finger at 8px width. The colour palette (washoku colours) appears on colour devices. On greyscale devices, you draw in black ink. Tap Send to seal the letter.
-
-### The Conservatory
-
-```
-← Conservatory
-─────────────────────────────────────────────
-Gods, Wasps and Stranglers
-Mike Shanahan · You are 37% in.
-Plant a seed →
-─────────────────────────────────────────────
-SEEDS IN THIS BOOK
-┌───────────────────────────────────────────┐
-│ I never thought about how many animals    │
-│ a single tree feeds.                      │
-│ driftwood42 · early in the book ·         │
-│ planted in 春分 Vernal equinox             │
-└───────────────────────────────────────────┘
-─────────────────────────────────────────────
-ROOMS IN BLOOM
-Gods, Wasps and Stranglers
-```
+<p align="center">
+  <img src="assets/eink-conservatory.png" width="416" alt="Illustration of the Conservatory on an e-reader: the current book, a seed planted by another reader, and the rooms in bloom.">
+  <img src="assets/shot-iphone-conservatory.png" width="278" alt="Screenshot of the Conservatory on iPhone.">
+</p>
 
 The Conservatory opens on the book you are reading. Tap *Plant a seed* to leave a thought there, at the point you have reached or about the book as a whole. Tap a seed to read it in full, answer it, or report it. Seeds planted further on than you have read stay hidden until you reach them.
 
@@ -139,75 +151,96 @@ While reading in KOReader, select a line and choose *Plant in Tomo* to plant it 
 
 When someone answers a seed, or when someone else is reading the same book as you, that book's room appears under *Rooms in bloom*.
 
-### The 24 Sekki
+<br>
 
-```
-┌──────────────────────────────────┐
-│                                  │
-│         二十四節気                │
-│                                  │
-│         The 24 Sekki             │
-│                                  │
-│   Tomo follows the ancient       │
-│   Japanese calendar of 24        │
-│   micro-seasons, each marking    │
-│   a shift in the natural world.  │
-│                                  │
-│   ──────────────────────────     │
-│                                  │
-│   Previous                       │
-│   啓蟄 Keichitsu                 │
-│   Insects awaken                 │
-│   ~ March 5                      │
-│                                  │
-│   Current                        │
-│   春分 Shunbun                   │
-│   Vernal equinox                 │
-│   ~ March 20                     │
-│                                  │
-│   Next                           │
-│   清明 Seimei                    │
-│   Pure brightness                │
-│   ~ April 5                      │
-│                                  │
-└──────────────────────────────────┘
-```
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/plate-letters-dark.png">
+    <img src="assets/plate-letters-light.png" width="340" alt="Letters by hand (文通, buntsu, letters)">
+  </picture>
+</h2>
 
-Tap the sekki greeting on the home screen to see this. Shows the previous, current, and next micro-season. Tap anywhere to dismiss.
+**Pen pal letters.** On devices that support drawing, you can be matched with another reader who shares your taste. Exchange handwritten ink letters drawn on your screen. Letters take hours to arrive, not because the network is slow, but because that is how letters work.
 
-### Settings
+**Postcrossing.** Draw a letter and send it into the world. After you send one, you receive one from a different reader somewhere. Like postcrossing, but for people who read.
 
-```
-← Back
+<p align="center">
+  <img src="assets/eink-letter.png" width="416" alt="Illustration of the letter canvas on an e-reader: a sheet with handwriting, the eight ink names, and Clear and Send.">
+  <img src="assets/shot-iphone-canvas.png" width="278" alt="Screenshot of the letter canvas on iPhone, with an empty sheet addressed to another reader.">
+</p>
 
-Tomo reads nothing you do not choose to share.
+On e-readers with a stylus, draw with the pen at 4px width. On touchscreen devices, draw with your finger at 8px width. The colour palette (washoku colours) appears on colour devices. On greyscale devices, you draw in black ink. Tap Send to seal the letter.
 
-NOTIFICATIONS
-While reading [off]
-Pen pal letters [on]
+<br>
 
-READING
-Share current book [on]
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/plate-seasons-dark.png">
+    <img src="assets/plate-seasons-light.png" width="340" alt="The 24 small seasons (二十四節気, nijushi sekki)">
+  </picture>
+</h2>
 
-DISPLAY
-Font size [small]
-Message spacing [close]
+Tomo is seasonally conscious. It follows Japan's 二十四節気 (nijushi sekki), the ancient calendar of 24 micro-seasons, each marking a shift in the natural world. Each lasts about fifteen days. The current sekki appears quietly on the home screen, a quiet thread tying the digital to the physical world. On colour devices, the background shifts subtly through the year. You may never notice. That is the point.
 
-ACCOUNT
-Export my data
-Leave Tomo
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/sekki-ring-dark.png">
+    <img src="assets/sekki-ring-light.png" width="432" alt="The 24 sekki arranged as a ring through the year, from 立春 (spring begins) round to 大寒 (great cold).">
+  </picture>
+  <img src="assets/eink-sekki.png" width="312" alt="Illustration of the sekki panel on an e-reader, showing the previous, current and next micro-season.">
+</p>
 
-ABOUT
-Tomo v2.9.2
-友 (tomo) means "friend" in Japanese.
-(c) 2026 James Edward Honiball
-```
+Tap the seasonal greeting on the home screen to learn which sekki you are in, what came before, and what comes next. Tap anywhere to dismiss.
 
-Tap [shelf] on the home screen, then [settings]. All sharing is opt-in. Export your data or leave Tomo at any time.
+<details>
+<summary>All 24, in order</summary>
+<br>
 
-## Installation
+**Spring.** 立春 Spring begins · 雨水 Rain water · 啓蟄 Insects awaken · 春分 Vernal equinox · 清明 Pure brightness · 穀雨 Grain rain
 
-### Before you begin
+**Summer.** 立夏 Summer begins · 小満 Grain ripens · 芒種 Seeds are sown · 夏至 Summer solstice · 小暑 Small heat · 大暑 Great heat
+
+**Autumn.** 立秋 Autumn begins · 処暑 Heat recedes · 白露 White dew · 秋分 Autumnal equinox · 寒露 Cold dew · 霜降 Frost descends
+
+**Winter.** 立冬 Winter begins · 小雪 Small snow · 大雪 Great snow · 冬至 Winter solstice · 小寒 Small cold · 大寒 Great cold
+
+</details>
+
+<br>
+
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/plate-privacy-dark.png">
+    <img src="assets/plate-privacy-light.png" width="340" alt="Privacy (静寂, seijaku, stillness)">
+  </picture>
+</h2>
+
+Tomo knows the minimum necessary about you.
+
+Your device is identified by a one-way hash. Your reading progress stays on your device. Messages are visible only to members of the room. Ink letters are stored privately and visible only to the recipient.
+
+There is no analytics. No telemetry. No third-party tracking. Crash reports contain only technical data (device model, error details) to help improve the app. No reading data, messages, or personal content is ever included.
+
+<p align="center">
+  <img src="assets/eink-settings.png" width="416" alt="Illustration of the settings screen on an e-reader: notifications, sharing the current book, display, export my data, leave Tomo.">
+</p>
+
+On the e-reader, tap [shelf] on the home screen, then [settings]. All sharing is opt-in. Export your data or leave Tomo at any time.
+
+<br>
+
+<h2 id="installation">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/plate-install-dark.png">
+    <img src="assets/plate-install-light.png" width="340" alt="Installation (導入, donyu, setting up)">
+  </picture>
+</h2>
+
+### From the App Store
+
+Get Tomo from the [App Store](https://apps.apple.com/app/tomo-reading-companion/id6841104433). Nothing else is needed.
+
+### On your e-reader: before you begin
 
 Tomo is a plugin for [KOReader](https://koreader.rocks/), an open source reading application for e-ink devices. It is not a standalone app. You need KOReader installed on your Kobo or Kindle before Tomo can run.
 
@@ -247,7 +280,9 @@ Requires KOReader 2024.07 or later.
 
 You only need to do this once. From then on, Tomo updates itself over Wi-Fi.
 
-### Quick install (Windows)
+<details>
+<summary><b>Quick install (Windows)</b></summary>
+<br>
 
 If you prefer, one PowerShell command does all of the steps above: it downloads the latest release, finds your connected e-reader on any drive letter, and installs the plugin. Connect your e-reader first, then paste this into PowerShell and press Enter:
 
@@ -257,7 +292,11 @@ If you prefer, one PowerShell command does all of the steps above: it downloads 
 
 When it finishes, safely eject the drive and restart KOReader. The same command also updates an existing install to the latest version.
 
-### If Tomo does not appear
+</details>
+
+<details>
+<summary><b>If Tomo does not appear</b></summary>
+<br>
 
 - **Check the second page of the Tools menu.** KOReader paginates its menus, and Tomo may be on page two.
 - **Check Plugin management.** On KOReader 2026.07 and later, open Tools → More tools → Plugin management → User plugins and make sure Tomo is enabled. A plugin switched off there is hidden from the Tools menu.
@@ -265,7 +304,16 @@ When it finishes, safely eject the drive and restart KOReader. The same command 
 - **Check the folder name.** It must be exactly `tomo.koplugin`, not `tomo.koplugin-v2.9.2` or `tomo`.
 - **Restart properly.** Exit KOReader fully and reopen it.
 
-## Supported devices
+</details>
+
+<br>
+
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/plate-devices-dark.png">
+    <img src="assets/plate-devices-light.png" width="340" alt="Supported devices (端末, tanmatsu, devices)">
+  </picture>
+</h2>
 
 Tomo works on any device that runs KOReader. What you can do depends on your hardware:
 
@@ -281,34 +329,33 @@ Tomo works on any device that runs KOReader. What you can do depends on your har
 
 Tested and developed on a Kobo Libra Colour.
 
-## Privacy
+<br>
 
-Tomo knows the minimum necessary about you.
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/plate-support-dark.png">
+    <img src="assets/plate-support-light.png" width="340" alt="Support Tomo (支援, shien, support)">
+  </picture>
+</h2>
 
-Your device is identified by a one-way hash. Your reading progress stays on your device. Messages are visible only to members of the room. Ink letters are stored privately and visible only to the recipient.
-
-There is no analytics. No telemetry. No third-party tracking. Crash reports contain only technical data (device model, error details) to help improve the app. No reading data, messages, or personal content is ever included.
-
-## The seasons
-
-Tomo is seasonally conscious. It follows Japan's 二十四節気 (nijushi sekki), the ancient calendar of 24 micro-seasons. Each lasts about fifteen days. The current sekki appears on the home screen, a quiet thread tying the digital to the physical world.
-
-Tap the seasonal greeting to learn which sekki you are in, what came before, and what comes next.
-
-## Support Tomo
-
-Tomo is free and made by one person in the evenings. If it has made your reading a little less solitary, a coffee ($5) or a GitHub sponsorship is the nicest way to say so, and it pays for the server that carries your letters.
+The plugin is free, and Tomo is made by one person in the evenings. If it has made your reading a little less solitary, a coffee ($5) or a GitHub sponsorship is the nicest way to say so, and it pays for the server that carries your letters.
 
 <p align="center">
-  <a href="https://github.com/sponsors/Tokeloshe"><img src="https://img.shields.io/badge/Sponsor%20on%20GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub" height="40"></a>
-  &nbsp;&nbsp;
-  <a href="https://buymeacoffee.com/Tokeloshe"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="40"></a>
+  <a href="https://github.com/sponsors/Tokeloshe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-sponsor-dark.png"><img src="assets/btn-sponsor-light.png" width="244" alt="Sponsor on GitHub"></picture></a>
+  <a href="https://buymeacoffee.com/Tokeloshe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-coffee-dark.png"><img src="assets/btn-coffee-light.png" width="244" alt="Buy me a coffee"></picture></a>
 </p>
 
 <p align="center"><sub>GitHub Sponsors: two clicks if you are signed in to GitHub. Buy Me a Coffee: any card, no account needed.</sub></p>
 
 Can't right now? A star on this page or a clear bug report helps Tomo just as much.
 
----
+<br>
 
-Copyright (c) 2026 James Edward Honiball. All Rights Reserved.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/band-dark.png">
+    <img src="assets/band-light.png" width="240" alt="">
+  </picture>
+</p>
+
+<p align="center"><sub>Copyright (c) 2026 James Edward Honiball. All Rights Reserved.</sub></p>
