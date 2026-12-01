@@ -8,21 +8,21 @@
 [![Sponsor](https://img.shields.io/badge/sponsor-GitHub-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Tokeloshe)
 [![Buy me a coffee](https://img.shields.io/badge/buy%20me%20a%20coffee-%245-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/Tokeloshe)
 
-A social reading companion for Kobo and Kindle e-readers, with apps for iPhone, iPad and Mac on the way.
+A social reading companion for Kobo and Kindle e-readers, now also on iPhone and iPad, with the Mac app on the way.
 
 Tomo (友, friend) is a plugin for KOReader that adds quiet social presence to your reading life. It is not a social network. It has no feed, no algorithm, no engagement metrics. It is simply a place where readers can be together.
 
 ## Tomo for iPhone, iPad and Mac
 
-[![Tomo for iPhone: coming soon](https://img.shields.io/badge/iPhone-Coming%20Soon-8a8a8a?style=for-the-badge)](https://tomo.lightwards.com)
-[![Tomo for iPad: coming soon](https://img.shields.io/badge/iPad-Coming%20Soon-8a8a8a?style=for-the-badge)](https://tomo.lightwards.com)
+[![Tomo for iPhone on the App Store](https://img.shields.io/badge/iPhone-App%20Store-1a1a18?style=for-the-badge)](https://apps.apple.com/app/tomo-reading-companion/id6841104433)
+[![Tomo for iPad on the App Store](https://img.shields.io/badge/iPad-App%20Store-1a1a18?style=for-the-badge)](https://apps.apple.com/app/tomo-reading-companion/id6841104433)
 [![Tomo for Mac: coming soon](https://img.shields.io/badge/Mac-Coming%20Soon-8a8a8a?style=for-the-badge)](https://tomo.lightwards.com)
 
-Tomo is coming to the App Store for iPhone, iPad and Mac. The same rooms, the same seeds in the Conservatory, the same readers. Letters are written by hand there too, with a finger or an Apple Pencil, and a paper book can join in: point the camera at its barcode and Tomo knows what you are reading.
+Tomo is on the App Store for iPhone and iPad, and the Mac app is coming. The same rooms, the same seeds in the Conservatory, the same readers. Letters are written by hand there too, with a finger or an Apple Pencil, and a paper book can join in: point the camera at its barcode and Tomo knows what you are reading.
 
 If you already use Tomo on your e-reader, a short code from *Settings → Link a phone* makes you the same reader on every device. You do not need an e-reader to use the apps.
 
-The apps are with Apple for review. When they are released, these buttons will lead to the App Store. The plugin for e-readers stays free.
+The Mac app is with Apple for review; its button will lead to the App Store when it is released. The apps are a subscription with a free trial. The plugin for e-readers stays free.
 
 ## A place for readers
 
