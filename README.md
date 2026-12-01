@@ -20,7 +20,7 @@ Tomo is that bookshop, living inside your e-reader.
 
 **Genre rooms.** Eight permanent rooms where readers gather around what they love: Fantasy and Sci-Fi, Romance, Literary Fiction, Thriller and Mystery, Non-Fiction, Horror, Historical Fiction, and Young Adult. Messages are paginated like book pages. Tap to turn.
 
-**The Conservatory.** When two or more readers are reading the same book at the same time, a room blooms automatically. No one creates it. It simply appears, like wildflowers. When readers drift apart, the room fades. The Conservatory is where you find these rooms.
+**The Conservatory.** Leave a seed in the book you are reading: a line you loved, or a thought of your own. It waits there for whoever reads that book next, and their seeds wait for you. A seed is shown only once you have read as far as the reader who planted it, so nothing is given away. Answer a seed and that book's room blooms. A room also blooms by itself when two readers are in the same book at the same time. No one creates it. It simply appears, like wildflowers. A seed fades after a year, a room after a month of quiet.
 
 **Pen pal letters.** On devices that support drawing, you can be matched with another reader who shares your taste. Exchange handwritten ink letters drawn on your screen. Letters take hours to arrive, not because the network is slow, but because that is how letters work.
 
@@ -104,18 +104,28 @@ On devices with a stylus, draw with the pen at 4px width. On touchscreen devices
 
 ```
 ← Conservatory
-
-         The conservatory is quiet.
-
-    When two readers open the same book,
-    a room blooms here, a space to share
-    the experience of reading together.
-
-    Rooms fade gently after seven days
-    of stillness.
+─────────────────────────────────────────────
+Gods, Wasps and Stranglers
+Mike Shanahan · You are 37% in.
+Plant a seed →
+─────────────────────────────────────────────
+SEEDS IN THIS BOOK
+┌───────────────────────────────────────────┐
+│ I never thought about how many animals    │
+│ a single tree feeds.                      │
+│ driftwood42 · early in the book ·         │
+│ planted in 春分 Vernal equinox             │
+└───────────────────────────────────────────┘
+─────────────────────────────────────────────
+ROOMS IN BLOOM
+Gods, Wasps and Stranglers
 ```
 
-This is the empty state. When someone else is reading the same book as you, a room appears here automatically. No action needed. Just keep reading.
+The Conservatory opens on the book you are reading. Tap *Plant a seed* to leave a thought there, at the point you have reached or about the book as a whole. Tap a seed to read it in full, answer it, or report it. Seeds planted further on than you have read stay hidden until you reach them.
+
+While reading in KOReader, select a line and choose *Plant in Tomo* to plant it without typing. Seeds planted without Wi-Fi are kept and planted the next time Tomo is online.
+
+When someone answers a seed, or when someone else is reading the same book as you, that book's room appears under *Rooms in bloom*.
 
 ### The 24 Sekki
 
@@ -176,7 +186,7 @@ Export my data
 Leave Tomo
 
 ABOUT
-Tomo v2.8.1
+Tomo v2.9.0
 友 (tomo) means "friend" in Japanese.
 (c) 2026 James Edward Honiball
 ```
@@ -240,7 +250,7 @@ When it finishes, safely eject the drive and restart KOReader. The same command 
 - **Check the second page of the Tools menu.** KOReader paginates its menus, and Tomo may be on page two.
 - **Check Plugin management.** On KOReader 2026.07 and later, open Tools → More tools → Plugin management → User plugins and make sure Tomo is enabled. A plugin switched off there is hidden from the Tools menu.
 - **Check the folder nesting.** The file `main.lua` must be at `plugins/tomo.koplugin/main.lua`. If it ended up at `plugins/tomo.koplugin/tomo.koplugin/main.lua`, move the inner folder up one level.
-- **Check the folder name.** It must be exactly `tomo.koplugin`, not `tomo.koplugin-v2.8.1` or `tomo`.
+- **Check the folder name.** It must be exactly `tomo.koplugin`, not `tomo.koplugin-v2.9.0` or `tomo`.
 - **Restart properly.** Exit KOReader fully and reopen it.
 
 ## Supported devices
