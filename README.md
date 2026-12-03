@@ -57,13 +57,6 @@ A subscription with a free trial.
 The Mac app is with Apple for review.
 </sub></p>
 
-<p align="center">
-  <a href="https://github.com/Tokeloshe/tomo/releases/latest"><img src="https://img.shields.io/github/v/release/Tokeloshe/tomo?sort=semver&label=release&style=flat-square&labelColor=6b6560&color=1a1a18" alt="Latest release"></a>
-  <a href="https://github.com/Tokeloshe/tomo/releases/latest"><img src="https://img.shields.io/github/downloads/Tokeloshe/tomo/latest/total?label=downloads%20(latest)&style=flat-square&labelColor=6b6560&color=5b7a5b" alt="Downloads of the latest release"></a>
-  <a href="https://github.com/sponsors/Tokeloshe"><img src="https://img.shields.io/badge/sponsor-GitHub-b5747a?style=flat-square&labelColor=6b6560" alt="Sponsor on GitHub"></a>
-  <a href="https://buymeacoffee.com/Tokeloshe"><img src="https://img.shields.io/badge/buy%20me%20a%20coffee-%245-a08050?style=flat-square&labelColor=6b6560" alt="Buy me a coffee, $5"></a>
-</p>
-
 <br>
 
 <h2>
@@ -80,8 +73,8 @@ Tomo is that bookshop, living inside your e-reader and, now, on your iPhone, iPa
 It adds quiet social presence to your reading life. It is not a social network. It has no feed, no algorithm, no engagement metrics. It is simply a place where readers can be together.
 
 <p align="center">
-  <img src="assets/eink-home.png" width="416" alt="Illustration of the Tomo home screen on an e-reader: the season in the header, the book being read, the eight rooms, the Conservatory and pen pal letters.">
-  <img src="assets/shot-iphone-home.png" width="278" alt="Screenshot of the Tomo home screen on iPhone.">
+  <img src="assets/eink-home.png" width="440" alt="Illustration of the Tomo home screen on an e-reader: the season in the header, the book being read, the eight rooms, the Conservatory and pen pal letters.">
+  <img src="assets/shot-iphone-home.png" width="302" alt="Screenshot of the Tomo home screen on iPhone.">
 </p>
 
 <p align="center"><sub>The e-reader panels on this page are illustrations, drawn for this page. The iPhone, iPad and Mac images are real screenshots.</sub></p>
@@ -99,7 +92,7 @@ The apps are a subscription with a free trial. The plugin for e-readers stays fr
 The Mac app is with Apple for review; its button will lead to the App Store when it is released.
 
 <p align="center">
-  <img src="assets/shot-devices.png" width="760" alt="Screenshots of Tomo on three devices, shown inside plain drawn outlines: the home screen on Mac, the Conservatory on iPad and a genre room on iPhone.">
+  <img src="assets/shot-devices.png" width="800" alt="Screenshots of Tomo on three devices, shown inside drawn device frames: the home screen on Mac, the Conservatory on iPad and a genre room on iPhone.">
 </p>
 
 <br>
@@ -123,8 +116,8 @@ Eight permanent rooms where readers gather around what they love. Each has its o
 Messages are paginated like book pages. Tap to turn. On the e-reader, quick reply buttons sit below the messages for fast responses. Tap the text field to type your own message. Tap the back arrow to return home.
 
 <p align="center">
-  <img src="assets/eink-room.png" width="416" alt="Illustration of a genre room on an e-reader: two short messages, three quick replies and a field to write in.">
-  <img src="assets/shot-iphone-room.png" width="278" alt="Screenshot of the Fantasy and Sci-Fi room on iPhone.">
+  <img src="assets/eink-room.png" width="440" alt="Illustration of a genre room on an e-reader: two short messages, three quick replies and a field to write in.">
+  <img src="assets/shot-iphone-room.png" width="302" alt="Screenshot of the Fantasy and Sci-Fi room on iPhone.">
 </p>
 
 <br>
@@ -141,8 +134,8 @@ Leave a seed in the book you are reading: a line you loved, or a thought of your
 Answer a seed and that book's room blooms. A room also blooms by itself when two readers are in the same book at the same time. No one creates it. It simply appears, like wildflowers. A seed fades after a year, a room after a month of quiet.
 
 <p align="center">
-  <img src="assets/eink-conservatory.png" width="416" alt="Illustration of the Conservatory on an e-reader: the current book, a seed planted by another reader, and the rooms in bloom.">
-  <img src="assets/shot-iphone-conservatory.png" width="278" alt="Screenshot of the Conservatory on iPhone.">
+  <img src="assets/eink-conservatory.png" width="440" alt="Illustration of the Conservatory on an e-reader: the current book, a seed planted by another reader, and the rooms in bloom.">
+  <img src="assets/shot-iphone-conservatory.png" width="302" alt="Screenshot of the Conservatory on iPhone.">
 </p>
 
 The Conservatory opens on the book you are reading. Tap *Plant a seed* to leave a thought there, at the point you have reached or about the book as a whole. Tap a seed to read it in full, answer it, or report it. Seeds planted further on than you have read stay hidden until you reach them.
@@ -165,8 +158,8 @@ When someone answers a seed, or when someone else is reading the same book as yo
 **Postcrossing.** Draw a letter and send it into the world. After you send one, you receive one from a different reader somewhere. Like postcrossing, but for people who read.
 
 <p align="center">
-  <img src="assets/eink-letter.png" width="416" alt="Illustration of the letter canvas on an e-reader: a sheet with handwriting, the eight ink names, and Clear and Send.">
-  <img src="assets/shot-iphone-canvas.png" width="278" alt="Screenshot of the letter canvas on iPhone, with an empty sheet addressed to another reader.">
+  <img src="assets/eink-letter.png" width="440" alt="Illustration of the letter canvas on an e-reader: a sheet with handwriting, the eight ink names, and Clear and Send.">
+  <img src="assets/shot-iphone-canvas.png" width="302" alt="Screenshot of the letter canvas on iPhone, with an empty sheet addressed to another reader.">
 </p>
 
 On e-readers with a stylus, draw with the pen at 4px width. On touchscreen devices, draw with your finger at 8px width. The colour palette (washoku colours) appears on colour devices. On greyscale devices, you draw in black ink. Tap Send to seal the letter.
@@ -222,7 +215,7 @@ Your device is identified by a one-way hash. Your reading progress stays on your
 There is no analytics. No telemetry. No third-party tracking. Crash reports contain only technical data (device model, error details) to help improve the app. No reading data, messages, or personal content is ever included.
 
 <p align="center">
-  <img src="assets/eink-settings.png" width="416" alt="Illustration of the settings screen on an e-reader: notifications, sharing the current book, display, export my data, leave Tomo.">
+  <img src="assets/eink-settings.png" width="440" alt="Illustration of the settings screen on an e-reader: notifications, sharing the current book, display, export my data, leave Tomo.">
 </p>
 
 On the e-reader, tap [shelf] on the home screen, then [settings]. All sharing is opt-in. Export your data or leave Tomo at any time.
