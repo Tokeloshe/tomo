@@ -34,27 +34,14 @@
   </picture>
 </p>
 
-<!--
-  WHEN THE MAC APP IS RELEASED, make these four edits. Nothing else on the page mentions
-  that the Mac app is waiting.
-  1. The Mac button, the third link just below. Replace the whole line with:
-     <a href="https://apps.apple.com/app/tomo-reading-companion/id6841104433"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-mac-dark.png"><img src="assets/btn-mac-light.png" width="244" alt="Tomo for Mac on the App Store"></picture></a>
-  2. The caption under the buttons: delete the line "The Mac app is with Apple for review."
-  3. Under "One reader, every device": delete the paragraph that begins
-     "The Mac app is with Apple for review;".
-  4. Same section, first paragraph: change "for iPhone and iPad." to
-     "for iPhone, iPad and Mac."
-  Then delete this comment. assets/btn-mac-soon-light.png and -dark.png can go too.
--->
 <p align="center">
   <a href="https://apps.apple.com/app/tomo-reading-companion/id6841104433"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-iphone-dark.png"><img src="assets/btn-iphone-light.png" width="244" alt="Tomo for iPhone on the App Store"></picture></a>
   <a href="https://apps.apple.com/app/tomo-reading-companion/id6841104433"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-ipad-dark.png"><img src="assets/btn-ipad-light.png" width="244" alt="Tomo for iPad on the App Store"></picture></a>
-  <a href="https://tomo.lightwards.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-mac-soon-dark.png"><img src="assets/btn-mac-soon-light.png" width="244" alt="Tomo for Mac: coming soon"></picture></a>
+  <a href="https://apps.apple.com/app/tomo-reading-companion/id6841104433"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-mac-dark.png"><img src="assets/btn-mac-light.png" width="244" alt="Tomo for Mac on the App Store"></picture></a>
 </p>
 
 <p align="center"><sub>
 A subscription with a free trial.
-The Mac app is with Apple for review.
 </sub></p>
 
 <p align="center">
@@ -87,13 +74,11 @@ The home screen shows everything at a glance. The current sekki season sits in t
 
 ### One reader, every device
 
-Tomo began as a plugin for KOReader on Kobo and Kindle. It is now also on the App Store for iPhone and iPad. The same rooms, the same seeds in the Conservatory, the same readers. Letters are written by hand there too, with a finger or an Apple Pencil, and a paper book can join in: point the camera at its barcode and Tomo knows what you are reading.
+Tomo began as a plugin for KOReader on Kobo and Kindle. It is now also on the App Store for iPhone, iPad and Mac. The same rooms, the same seeds in the Conservatory, the same readers. Letters are written by hand there too, with a finger or an Apple Pencil, and a paper book can join in: point the camera at its barcode and Tomo knows what you are reading.
 
 If you already use Tomo on your e-reader, a short code from *Settings → Link a phone* makes you the same reader on every device. You do not need an e-reader to use the apps.
 
 The apps are a subscription with a free trial. The plugin for e-readers stays free.
-
-The Mac app is with Apple for review; its button will lead to the App Store when it is released.
 
 <p align="center">
   <img src="assets/shot-devices.png" width="800" alt="Screenshots of Tomo on three devices, shown inside drawn device frames: the home screen on Mac, the Conservatory on iPad and a genre room on iPhone.">
