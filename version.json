@@ -1,7 +1,7 @@
 {
     "_copyright": "© 2026 James Edward Honiball. All Rights Reserved. Tomo™ (友)",
-    "version": "2.9.2",
-    "url": "https://raw.githubusercontent.com/Tokeloshe/tomo/main/tomo.koplugin-v2.9.2.zip",
-    "notes": "The Conservatory has seeds: leave a thought in the book you are reading for whoever reads it next. This update also keeps your e-reader and the Tomo app agreed on which book you are in.",
+    "version": "2.9.3",
+    "url": "https://raw.githubusercontent.com/Tokeloshe/tomo/main/tomo.koplugin-v2.9.3.zip",
+    "notes": "Linking now works. In Settings, tap \"Link a phone or Mac\" to get a code, then type it into the Tomo app. Tomo: Reading Companion is on the App Store for iPhone, iPad and Mac. Search for it there, or visit tomo.lightwards.com. This update also mends e-readers that had quietly stopped saving to Tomo.",
     "min_koreader": "2024.07"
 }
