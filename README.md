@@ -45,7 +45,7 @@ A subscription with a free trial.
 </sub></p>
 
 <p align="center">
-  <a href="https://github.com/Tokeloshe/tomo/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/downloads/Tokeloshe/tomo/latest/total?label=downloads%20of%20the%20latest%20release&style=flat-square&color=0d1117&labelColor=0d1117"><img src="https://img.shields.io/github/downloads/Tokeloshe/tomo/latest/total?label=downloads%20of%20the%20latest%20release&style=flat-square&color=ffffff&labelColor=ffffff" alt="Downloads of the latest release"></picture></a>
+  <a href="https://github.com/Tokeloshe/tomo/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://tomo.lightwards.com/badge/downloads-dark.svg"><img src="https://tomo.lightwards.com/badge/downloads-light.svg" alt="Downloads of Tomo for e-readers, all releases"></picture></a>
 </p>
 
 <br>
