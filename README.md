@@ -21,11 +21,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Tokeloshe/tomo/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-kobo-dark.png"><img src="assets/btn-kobo-light.png" width="244" alt="Tomo for Kobo: free plugin for KOReader, download the latest release"></picture></a>
-  <a href="https://github.com/Tokeloshe/tomo/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-kindle-dark.png"><img src="assets/btn-kindle-light.png" width="244" alt="Tomo for Kindle: free plugin for KOReader, download the latest release"></picture></a>
+  <a href="#installation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-kobo-dark.png"><img src="assets/btn-kobo-light.png" width="244" alt="Tomo for Kobo: free plugin for KOReader, how to install it"></picture></a>
+  <a href="#installation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-kindle-dark.png"><img src="assets/btn-kindle-light.png" width="244" alt="Tomo for Kindle: free plugin for KOReader, how to install it"></picture></a>
 </p>
 
-<p align="center"><sub>Free. Tomo runs inside <a href="https://koreader.rocks/">KOReader</a> on your e-reader. See <a href="#installation">Installation</a> below.</sub></p>
+<p align="center"><sub>Free. Tomo runs inside <a href="https://koreader.rocks/">KOReader</a> on your e-reader. New to this? <a href="#installation">Three steps</a>, below.</sub></p>
 
 <p align="center">
   <picture>
@@ -218,21 +218,35 @@ On the e-reader, tap [shelf] on the home screen, then [settings]. All sharing is
   </picture>
 </h2>
 
-### From the App Store
+### On iPhone, iPad and Mac
 
 Get Tomo from the [App Store](https://apps.apple.com/app/tomo-reading-companion/id6841104433). Nothing else is needed.
 
-### On your e-reader: before you begin
+### On a Kobo or Kindle: never done this before?
 
-Tomo is a plugin for [KOReader](https://koreader.rocks/), an open source reading application for e-ink devices. It is not a standalone app. You need KOReader installed on your Kobo or Kindle before Tomo can run.
+Tomo is not something you put on an e-reader by itself. It lives inside [KOReader](https://koreader.rocks/), a free reading app that many people add to their e-readers. So there are three steps, and only the first takes any thought.
 
-If you do not have KOReader yet, visit the [KOReader installation wiki](https://github.com/koreader/koreader/wiki) for step by step guides for your specific device. Installation takes a few minutes and does not modify your device permanently.
+<p align="center">
+  <a href="#1-get-koreader"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/step-1-dark.png"><img src="assets/step-1-light.png" width="244" alt="Step 1. Get KOReader: a free reading app for e-readers"></picture></a>
+  <a href="#2-add-tomo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/step-2-dark.png"><img src="assets/step-2-light.png" width="244" alt="Step 2. Add Tomo: copy one folder over USB"></picture></a>
+  <a href="#3-open-it"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/step-3-dark.png"><img src="assets/step-3-light.png" width="244" alt="Step 3. Open it: in KOReader's Tools menu"></picture></a>
+</p>
 
-Requires KOReader 2024.07 or later.
+You need a computer and the USB cable that came with your e-reader. Steps 2 and 3 take a few minutes. Step 1 takes longer the first time. If KOReader is already on your e-reader, go straight to [step 2](#2-add-tomo).
 
-### Steps
+### 1. Get KOReader
 
-1. Download the latest release from the [Releases](https://github.com/Tokeloshe/tomo/releases) page.
+KOReader is a free, open source reading app for e-ink devices. It sits beside your e-reader's own software and does not replace it. Your books stay where they are, and you choose which of the two to open.
+
+**On a Kobo.** Every Kobo from the Kobo Touch onwards is supported. For new users KOReader recommends its semi-automated installer: you download two files, plug in your Kobo, and run the installer on your computer. Follow [KOReader's guide for Kobo](https://github.com/koreader/koreader/wiki/Installation-on-Kobo-devices). When it has finished, KOReader appears on your Kobo and you open it from there.
+
+**On a Kindle.** KOReader only runs on a Kindle that has already been set up for it, and whether that is possible depends on the model and the software it is running. [KOReader's guide for Kindle](https://github.com/koreader/koreader/wiki/Installation-on-Kindle-devices) says what is needed. If your Kindle has not been set up that way, Tomo is easier to try on a Kobo, or in the app for iPhone, iPad and Mac.
+
+Tomo needs KOReader 2024.07 or later.
+
+### 2. Add Tomo
+
+1. Download [tomo.koplugin-v2.9.3.zip](https://github.com/Tokeloshe/tomo/releases/latest/download/tomo.koplugin-v2.9.3.zip). That one file is all you need. If you go to the [Releases](https://github.com/Tokeloshe/tomo/releases) page instead, choose the file whose name begins with `tomo.koplugin`, not the ones called "Source code".
 
 2. Unzip it. You get a folder named `tomo.koplugin`. The name matters: it must be exactly `tomo.koplugin`. If your unzip tool wrapped it inside an outer folder, open that outer folder and use the `tomo.koplugin` folder from inside it.
 
@@ -258,7 +272,13 @@ Requires KOReader 2024.07 or later.
 
 6. Safely eject the drive, then restart KOReader. Exit it completely and open it again; putting the device to sleep is not a restart.
 
-7. Open the top menu, go to the Tools tab (the wrench icon), and find Tomo.
+### 3. Open it
+
+1. Open KOReader on your e-reader and turn Wi-Fi on. Tomo needs it to reach the rooms.
+
+2. Tap the top of the screen to show the menu, go to the Tools tab (the wrench icon), and tap Tomo.
+
+3. The first time, Tomo asks you to choose a name and, if you like, to write a haiku about yourself. Then you are in.
 
 You only need to do this once. From then on, Tomo updates itself over Wi-Fi.
 
